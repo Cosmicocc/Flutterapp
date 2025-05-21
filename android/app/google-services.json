@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "580883598106",
+    "project_id": "flutter-ua-50b0e",
+    "storage_bucket": "flutter-ua-50b0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580883598106:android:c2e7bdd4f9451bbfb53aa3",
+        "android_client_info": {
+          "package_name": "com.example.bullyng_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "580883598106-uoerg0d9u2b1gfriu0i0ouk6e8qlcie1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBchUU1T3GGweZ-YnTWdPO2UZCILyp6B2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "580883598106-uoerg0d9u2b1gfriu0i0ouk6e8qlcie1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
