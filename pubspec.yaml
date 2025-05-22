@@ -1,6 +1,6 @@
 name: bullyng_app
 description: "A new Flutter project."
-publish_to: 'none'
+publish_to: "none"
 version: 0.1.0
 
 environment:
@@ -8,13 +8,15 @@ environment:
 
 dependencies:
   cloud_firestore: ^5.6.7
+  cupertino_icons: ^1.0.2
   firebase_auth: ^5.5.3
   firebase_core: ^3.13.0
   flutter:
     sdk: flutter
-
+  fl_chart: ^0.65.0
   flutter_background: ^1.0.8
   noise_meter: ^5.0.2
+  flutter_dynamic_icon: ^2.1.0
 
 dev_dependencies:
   flutter_test:

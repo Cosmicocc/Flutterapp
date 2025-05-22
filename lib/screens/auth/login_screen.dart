@@ -1,9 +1,9 @@
-
 import 'package:flutter/material.dart';
 import '../../routes.dart';
 import '../../widgets/custom_text_field.dart';
 import '../../widgets/google_auth_button.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
 
@@ -80,7 +80,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   width: double.infinity,
                   child: ElevatedButton(
                     onPressed: () {
-                      Navigator.pushReplacementNamed(context, AppRoutes.contactsList);
+                      Navigator.pushReplacementNamed(context, AppRoutes.home);
 
                       print("hola");
                       /*
@@ -124,7 +124,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 GoogleAuthButton(
                   text: 'Continuar con Google',
                   onPressed: () {
-                    Navigator.pushReplacementNamed(context, AppRoutes.contactsList);
+                    Navigator.pushReplacementNamed(context, AppRoutes.home);
                   },
                 ),
                 const SizedBox(height: 24),

@@ -105,7 +105,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   child: ElevatedButton(
                     onPressed: () {
                       if (_formKey.currentState!.validate()) {
-                        Navigator.pushReplacementNamed(context, AppRoutes.contactsList);
+                        Navigator.pushReplacementNamed(context, AppRoutes.home);
                       }
                     },
                     child: const Text('Registrarte'),
@@ -133,7 +133,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 GoogleAuthButton(
                   text: 'Continuar con Google',
                   onPressed: () {
-                    Navigator.pushReplacementNamed(context, AppRoutes.test);
+                    Navigator.pushReplacementNamed(context, AppRoutes.home);
+                    ;
                   },
                 ),
                 const SizedBox(height: 24),

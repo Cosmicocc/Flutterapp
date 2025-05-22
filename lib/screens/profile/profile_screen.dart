@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../widgets/bottom_navigation.dart';
+import '../../routes.dart';
 
 class ProfileScreen extends StatefulWidget {
   const ProfileScreen({super.key});
@@ -17,7 +18,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
     });
 
     if (index == 0) {
-      Navigator.pop(context);
+      Navigator.pushNamed(context, AppRoutes.home);
+    } else if (index == 1) {
+      Navigator.pushNamed(
+        context,
+        AppRoutes.contactsList,
+      ); // << Esto navega a Contactos
+    } else if (index == 2) {
+      Navigator.pushNamed(context, AppRoutes.profile);
     }
   }
 
@@ -85,6 +93,26 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 ],
               ),
             ),
+            const SizedBox(height: 40),
+            // Añadimos el botón para modificar iconos
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 24),
+              child: ElevatedButton.icon(
+                icon: const Icon(Icons.palette),
+                label: const Text('Modificar Iconos'),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: const Color(0xFF6C63FF),
+                  foregroundColor: Colors.white,
+                  minimumSize: const Size(double.infinity, 50),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                ),
+                onPressed: () {
+                  Navigator.pushNamed(context, AppRoutes.iconSelector);
+                },
+              ),
+            ),
             const Spacer(),
           ],
         ),
@@ -110,10 +138,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         const SizedBox(height: 4),
         Text(
           label,
-          style: TextStyle(
-            fontSize: 14,
-            color: Colors.white.withOpacity(0.7),
-          ),
+          style: TextStyle(fontSize: 14, color: Colors.white.withOpacity(0.7)),
         ),
       ],
     );

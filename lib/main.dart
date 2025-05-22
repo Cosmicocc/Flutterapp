@@ -6,12 +6,9 @@ import 'package:bullyng_app/firebase_options.dart';
 import 'routes.dart';
 import 'theme.dart';
 
-
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(
-    options:DefaultFirebaseOptions.currentPlatform,
-  );
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   await FirebaseAuth.instance.useAuthEmulator('localhost', 58025);
 
   WidgetsFlutterBinding.ensureInitialized();
@@ -25,10 +22,10 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Contacts App',
+      title: 'Bullying App',
       theme: appTheme,
       debugShowCheckedModeBanner: false,
-      initialRoute: AppRoutes.register,
+      initialRoute: AppRoutes.register, // Mantén la ruta inicial como register
       routes: AppRoutes.routes,
     );
   }
